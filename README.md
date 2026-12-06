@@ -2,13 +2,6 @@
 
 In this project, I map the WordNet noun taxonomy, implement and evaluate five semantic similarity measures from scratch, disambiguate SemCor noun and verb senses, and investigate the ability of GloVe embeddings to capture hypernymy relationships and semantic similarity.
 
-## Author Information
-
-- **Name:** Mohd Asif
-- **Roll Number:** MSD25009
-- **Programme:** M.Sc. Data Science
-- **Institute:** Indian Institute of Information Technology, Lucknow
-
 ## Run
 
 Use Python 3.12. Allow at least 4 GB of available RAM and 1 GB of free disk space for the compulsory workflow.
@@ -205,13 +198,5 @@ The principal limitations of this project include:
 - Unverified Hindi bonus results and the use of an alternative Hindi WordNet representation.
 
 Future work may investigate contextual word embeddings, class-balanced classifiers, multiple lexical partitions, alternative sense aggregation strategies, and more robust statistical evaluation protocols.
-
-## Submission
-
-The assignment submission archive is named:
-
-`MSD25009_WordNetLab.zip`
-
-The archive contains the implementation, experimental results, visualizations, report, documentation, and supporting files required for reproducing the compulsory experiments.
 
 Downloaded datasets, pretrained embedding caches, virtual environments, and unnecessary temporary files are excluded from the submission archive.
