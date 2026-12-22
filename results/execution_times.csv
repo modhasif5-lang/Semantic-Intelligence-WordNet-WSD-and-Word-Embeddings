@@ -1,0 +1,24 @@
+part,experiment,seconds
+A,total,53.9903583000123
+B,total,83.18471030000364
+C,v: Random (5 seeds),0.0865693999803625
+C,v: MFS,0.23358710002503358
+C,v: Simplified Lesk,2.9087082000041846
+C,v: Extended Lesk,4.879348600021331
+C,v: Combined (including MFS and Extended Lesk),5.121965700061992
+C,v: Similarity WSD,4.783481799997389
+C,total,214.38542219999363
+C supplemental,n: Random (5 seeds),0.06830360001185909
+C supplemental,n: MFS,0.11078849999466911
+C supplemental,n: Simplified Lesk,0.33094359998358414
+C supplemental,n: Extended Lesk,3.5720795999804977
+C supplemental,n: Combined (including MFS and Extended Lesk),3.6870691999793053
+C supplemental,n: Similarity WSD,3.5502363000123296
+C supplemental,v: Random (5 seeds),0.07438410000759177
+C supplemental,v: MFS,0.22720069999922998
+C supplemental,v: Simplified Lesk,0.6935140000132378
+C supplemental,v: Extended Lesk,7.907535500009544
+C supplemental,v: Combined (including MFS and Extended Lesk),8.139447800000198
+C supplemental,v: Similarity WSD,5.508432999980869
+C supplemental,total,173.6150004999945
+D,total,43.34654830000363

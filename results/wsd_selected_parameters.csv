@@ -1,0 +1,7 @@
+system,pos,window,ensemble_threshold
+Simplified Lesk,n,2,
+Extended Lesk,n,2,4.0
+Similarity WSD,n,2,
+Simplified Lesk,v,2,
+Extended Lesk,v,2,1.0
+Similarity WSD,v,2,

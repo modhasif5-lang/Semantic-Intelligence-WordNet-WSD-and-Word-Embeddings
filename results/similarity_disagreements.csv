@@ -1,0 +1,6 @@
+word1,word2,human,score,human_rank,model_rank,gap,category,explanation
+cup,article,2.4,0.36631592258229845,0.15920398009950248,0.9203980099502488,0.7611940298507462,other: sense ambiguity,"Article can denote a manufactured item, so a rare general-object sense boosts the whole pair."
+marathon,sprint,7.47,0.05498097023937097,0.7611940298507462,0.06467661691542288,0.6965174129353233,other: lexical granularity,"Both are running events, distinguished by duration. The noun taxonomy places their race and dash senses apart."
+furnace,stove,8.79,0.06625610235317177,0.9203980099502488,0.22885572139303484,0.691542288557214,relatedness-not-similarity,Both provide heat. Their shared function is stronger than their location in the artifact taxonomy suggests.
+jaguar,car,7.27,0.056037638000867404,0.7263681592039801,0.07462686567164178,0.6517412935323383,missing sense,WordNet has the animal sense of jaguar but lacks the intended automobile brand sense.
+practice,institution,3.19,0.24443647588626352,0.26865671641791045,0.8557213930348259,0.5870646766169154,other: sense ambiguity,A recurrent custom and an established social practice can be close senses even when readers interpret institution as an organization.

@@ -1,0 +1,5 @@
+split,pos,tokens,mean_candidates
+development,n,86662,4.609378966559738
+test,n,0,
+development,v,69445,10.815969472244221
+test,v,18639,11.338000965717045
