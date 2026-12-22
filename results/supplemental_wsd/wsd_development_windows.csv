@@ -1,0 +1,25 @@
+system,pos,window,accuracy
+Simplified Lesk,n,2,0.7986840159692444
+Simplified Lesk,n,5,0.7751737394647346
+Simplified Lesk,n,10,0.7526985065799201
+Simplified Lesk,n,sentence,0.7250480555966287
+Extended Lesk,n,2,0.7847848587904775
+Extended Lesk,n,5,0.7586130415496082
+Extended Lesk,n,10,0.7365074671003993
+Extended Lesk,n,sentence,0.7223125831731481
+Similarity WSD,n,2,0.6825373355019961
+Similarity WSD,n,5,0.6357385775543398
+Similarity WSD,n,10,0.6392872985361526
+Similarity WSD,n,sentence,0.644832175070235
+Simplified Lesk,v,2,0.5897636767201985
+Simplified Lesk,v,5,0.5549027288157723
+Simplified Lesk,v,10,0.5233711972842408
+Simplified Lesk,v,sentence,0.488183836009923
+Extended Lesk,v,2,0.5846063454759107
+Extended Lesk,v,5,0.5543151847499673
+Extended Lesk,v,10,0.5366888627758193
+Extended Lesk,v,sentence,0.5228489358924141
+Similarity WSD,v,2,0.5476563520041781
+Similarity WSD,v,5,0.4685337511424468
+Similarity WSD,v,10,0.41402271837054444
+Similarity WSD,v,sentence,0.38236062149105626
